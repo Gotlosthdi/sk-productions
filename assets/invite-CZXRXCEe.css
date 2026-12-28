@@ -1,0 +1,1 @@
+html{background:#000}body{min-height:100dvh}@media print{@page{margin:16mm 15mm}html,body{color:#000;--lightningcss-light:initial;--lightningcss-dark: ;color-scheme:light;background:#fff;min-height:0}}
